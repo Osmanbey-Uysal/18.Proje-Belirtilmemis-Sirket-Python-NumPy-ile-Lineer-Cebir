@@ -1,0 +1,1 @@
+# 18.Proje-Belirtilmemis-Sirket-Python-NumPy-ile-Lineer-Cebir
